@@ -1,1 +1,22 @@
 ### 8/27/18
+* Setup Wikis for individual logs and team weekly management reports
+* Helped revise timeline
+* Worked on dynamic graphs configurator user interface / functionality / back-end support
+
+### Summer
+* Modified dev server to use proxy to better emulate production environment
+* Added applications feature
+* Added result file feature
+* Added icons to improve user interface
+* Integrated database with project
+* Added register user feature
+* Added user login / session features
+* Added security checks on front-end and back-end
+* Added saved requests feature
+* Added My Account screen and features
+* Added Manage Users screen and features
+* Added Results screen and features
+* Polished request result screen
+* Added data expiry feature
+* Added Guest Mode feature
+* Added Request Queue feature
