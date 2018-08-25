@@ -1,6 +1,7 @@
 ### 8/27/18
 * Setup Wikis for individual logs and team weekly management reports
 * Helped revise timeline
+* Helped fill out weekly management report
 * Worked on dynamic graphs configurator user interface / functionality / back-end support
 
 ### Summer
