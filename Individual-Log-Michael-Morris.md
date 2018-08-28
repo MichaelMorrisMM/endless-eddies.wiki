@@ -1,5 +1,6 @@
 ### 9/3/18
 * Completed basic pipeline for dynamic 2D graphs (configurator screen, request results screen, back-end support)
+* Implemented admin configurable user storage limit feature
 
 ### 8/27/18
 * Setup Wikis for individual logs and team weekly management reports
