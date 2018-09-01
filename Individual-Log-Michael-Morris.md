@@ -3,6 +3,7 @@
 * Implemented admin configurable user storage limit feature
 * Added configurable style schemes for 2D graphs
 * Attended / Presented demo for Professor Saad
+* Added application name for requests in results grid
 
 ### 8/27/18
 * Setup Wikis for individual logs and team weekly management reports
