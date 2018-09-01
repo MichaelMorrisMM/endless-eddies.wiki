@@ -1,3 +1,9 @@
+### 9/3/2018
+
+* I created weekly management report for this week
+* I finished setting up my new machine and it is properly running the application
+* I added validators to the application
+
 ### 8/27/18
 
 * I filled out my individual log
