@@ -1,3 +1,7 @@
+### 9/3/18
+- Attended / Presented demo for Professor Saad
+- Added static content for configurable home page tabs.
+
 ### 8/27/18
 - Helped coordinate team meeting times
 - Helped revise timeline
