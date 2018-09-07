@@ -1,3 +1,9 @@
+### 9/10/18
+* Helped Christian fix a bug where new regex validator's error message wasn't displaying properly
+* Finished configurable home page(s) feature
+* Implemented support for multiple command line programs
+* Polished / refactored Configurator - Execution screen
+
 ### 9/3/18
 * Completed basic pipeline for dynamic 2D graphs (configurator screen, request results screen, back-end support)
 * Implemented admin configurable user storage limit feature
