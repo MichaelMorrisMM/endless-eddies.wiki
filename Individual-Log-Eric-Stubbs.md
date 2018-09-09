@@ -1,3 +1,7 @@
+### 9/10/18
+* Looked into making downloadable output graphs through PDFs
+* Researched PDFBox library
+
 ### 9/3/18
 * Added feature to delete unwanted applications
 * Cleaned up application picker
