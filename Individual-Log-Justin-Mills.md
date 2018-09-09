@@ -1,6 +1,6 @@
 ### 9/10/18
 - Researched the possibility of running our framework in a docker container
-- Manually built a docker image running with our framework
+- Manually built a docker image running our framework
 
 ### 9/3/18
 - Attended / Presented demo for Professor Saad
