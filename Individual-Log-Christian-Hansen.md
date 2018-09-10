@@ -1,3 +1,8 @@
+### 9/10/2018
+
+* I created weekly management report PDF for this week
+* I worked on validators for the application
+
 ### 9/3/2018
 
 * I created weekly management report for this week
