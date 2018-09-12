@@ -1,5 +1,6 @@
 ### 9/17/18
 * Completed sub-task of Alpha feature #17 (Advanced Input Validation) [Added back-end parameter validation]
+* Completed sub-task of Alpha feature #17 (Advanced Input Validation) [Added modulo validation]
 
 ### 9/10/18
 * Helped Christian fix a bug where new regex validator's error message wasn't displaying properly
