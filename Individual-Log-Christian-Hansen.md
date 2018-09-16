@@ -1,3 +1,7 @@
+### 9/17/2018
+
+* I Researched solutions for implementing 20. It turns out it will not be as simple as we thought it was.
+
 ### 9/10/2018
 
 * I created weekly management report PDF for this week
