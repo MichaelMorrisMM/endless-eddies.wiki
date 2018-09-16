@@ -1,6 +1,6 @@
 ### 9/17/2018
 
-* I Researched solutions for implementing 20. It turns out it will not be as simple originally thought
+* I Researched solutions for implementing feature #20. It turns out it will not be as simple originally thought
 
 ### 9/10/2018
 
