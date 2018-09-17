@@ -1,3 +1,6 @@
+### 9/17/18
+* Started on feature #20, real-time style updates
+
 ### 9/10/18
 * Looked into making downloadable output graphs through PDFs
 * Researched PDFBox library
