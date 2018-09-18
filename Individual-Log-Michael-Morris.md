@@ -1,3 +1,6 @@
+### 9/24/18
+* Completed Beta feature #23 (Downloadable Graphs)
+
 ### 9/17/18
 * Completed sub-task of Alpha feature #17 (Advanced Input Validation) [Added back-end parameter validation]
 * Completed sub-task of Alpha feature #17 (Advanced Input Validation) [Added modulo validation]
