@@ -1,5 +1,6 @@
 ### 9/24/18
 * Completed Beta feature #23 (Downloadable Graphs)
+* Completed Beta feature #22 (Arbitrary URL Navigation)
 
 ### 9/17/18
 * Completed sub-task of Alpha feature #17 (Advanced Input Validation) [Added back-end parameter validation]
