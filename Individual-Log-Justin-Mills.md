@@ -1,3 +1,10 @@
+### 9/24/18
+- Completed feature # 19: Basic HTTPS Support
+  - Added `createSelfSignedCert` gradle task
+- Worked on sub-tasks of feature # 27: Advanced HTTPS Support
+  - Integration with automated CA
+- Fixed a couple bugs
+
 ### 9/17/18
 - Worked on sub-task of feature #25: Setup/Installation Documentation
   - Migrated sqlite database creation from windows batch script to gradle task
