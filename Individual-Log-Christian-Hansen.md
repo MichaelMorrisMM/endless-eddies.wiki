@@ -1,9 +1,9 @@
 ### 9/24/2018
 
-* I began changing the styles to use the themes service so that we can update the styles dynamically.
+* I began changing the styles to use the themes service so that we can update the styles dynamically. (#20)
 * I created the weekly management report PDF for this week.
 
-### 9/17/2018
+### 9/17/201
 
 * I researched solutions for implementing feature #20. It turns out it will not be as simple originally thought
 * I created weekly management report PDF for this week
