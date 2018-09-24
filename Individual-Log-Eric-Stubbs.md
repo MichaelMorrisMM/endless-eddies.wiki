@@ -1,3 +1,6 @@
+### 9/24/18
+* Continued work on feature #20, real-time style updates
+
 ### 9/17/18
 * Started on feature #20, real-time style updates
 
