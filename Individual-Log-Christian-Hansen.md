@@ -1,3 +1,8 @@
+### 9/31/2018
+
+* I continued working on #20
+* I created WMR and WMR PDF
+
 ### 9/24/2018
 
 * I began changing the styles to use the themes service so that we can update the styles dynamically. (#20)
