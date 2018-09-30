@@ -1,3 +1,7 @@
+### 10/1/18
+* Completed sub-task of Beta feature #20 (Built-in Styles / Real-Time Style Updates) [Application colors now determined dynamically instead of being hard-coded]
+* Completed sub-task of Beta feature #20 (Built-in Styles / Real-Time Style Updates) [Added theme picker page / mechanism]
+
 ### 9/24/18
 * Completed Beta feature #23 (Downloadable Graphs)
 * Completed Beta feature #22 (Arbitrary URL Navigation)
