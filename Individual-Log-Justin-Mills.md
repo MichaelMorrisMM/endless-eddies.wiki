@@ -1,3 +1,9 @@
+## 10/1/18
+- Worked on sub-tasks of feature # 27: Advanced HTTPS Support
+  - Updated installation to use official packages in order to simplify installation process.
+- Worked on sub-tasks of feature # 21: Integration with Third-Party Credentials
+  - Researched integration with Github's authentication
+
 ### 9/24/18
 - Completed feature # 19: Basic HTTPS Support
   - Added `createSelfSignedCert` gradle task
