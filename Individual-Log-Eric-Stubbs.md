@@ -1,5 +1,5 @@
 ### 10/1/18
-* Finished Beta feature #20, real-time style updates
+* Worked on feature #20, real-time style updates (worked on theme picker page, real-time updates).  
 
 ### 9/24/18
 * Continued work on feature #20, real-time style updates
