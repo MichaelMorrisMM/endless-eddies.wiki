@@ -1,3 +1,6 @@
+### 10/1/18
+* Finished Beta feature #20, real-time style updates
+
 ### 9/24/18
 * Continued work on feature #20, real-time style updates
 
