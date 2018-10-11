@@ -1,6 +1,7 @@
 ### 10/15/18
 * Finished Beta feature #20 (Built-in Styles / Real-Time Styles Updates)
 * Completed Production feature #26 (User-Defined Styles)
+* Finished Beta feature #18 (Advanced Input Parameters)
 
 ### 10/1/18
 * Completed sub-task of Beta feature #20 (Built-in Styles / Real-Time Style Updates) [Application colors now determined dynamically instead of being hard-coded]
