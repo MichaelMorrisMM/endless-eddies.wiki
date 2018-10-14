@@ -1,3 +1,8 @@
+## 10/15/18
+- Completed sub-tasks of Beta feature # 21: Integration with Third-Party Credentials
+  - Completed back-end and front-end integration for Github login
+  - Worked on back-end and front-end integration for Google login
+
 ## 10/1/18
 - Worked on sub-tasks of feature # 27: Advanced HTTPS Support
   - Updated installation to use official packages in order to simplify installation process.
