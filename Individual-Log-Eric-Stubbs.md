@@ -1,4 +1,7 @@
 ### 10/1/18
+* I didn't work on the project over the break
+
+### 10/1/18
 * Worked on feature #20, real-time style updates (worked on theme picker page, real-time updates).  
 
 ### 9/24/18
