@@ -1,6 +1,6 @@
 ### 10/15/18
 
-* I researched about feature #28 Interactive 3D-Graphs
+* I researched about feature #28 Interactive 3D-Graphs [options](https://1stwebdesigner.com/3d-javascript-libraries/)
 * I created WMR and WMR PDF
 
 ### 10/1/2018
