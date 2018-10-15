@@ -1,3 +1,8 @@
+### 10/15/18
+
+* I researched about feature #28 Interactive 3D-Graphs
+* I created WMR and WMR PDF
+
 ### 10/1/2018
 
 * I continued working on #20
