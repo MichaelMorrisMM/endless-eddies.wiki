@@ -1,3 +1,7 @@
+### 10/22/18
+* Completed Production feature #28 (Interactive 3D Graphs)
+* Contributed to user manual
+
 ### 10/15/18
 * Finished Beta feature #20 (Built-in Styles / Real-Time Styles Updates)
 * Completed Production feature #26 (User-Defined Styles)
