@@ -1,3 +1,6 @@
+### 10/22/18
+* Worked on User Manual, targeted at Professor Saad.
+
 ### 10/15/18
 * I didn't work on the project over the break.
 
