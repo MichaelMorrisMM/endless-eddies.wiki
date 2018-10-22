@@ -1,4 +1,6 @@
 ### 10/22/18
+* I helped work on the User Manual
+* I created WMR and WMR PDF
 
 ### 10/15/18
 
