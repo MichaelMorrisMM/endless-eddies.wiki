@@ -1,4 +1,5 @@
 ### Weekly Management Report links ( most recent first )
+* [10/22/2018 PDF](https://drive.google.com/open?id=1pD_VqGpXyVT_rDfiHuDfpK8j0fOXd8cH)
 * [10/15/2018 PDF](https://drive.google.com/open?id=1KB5PnyRLQjm7fy1-c_FjIjeVshSkcuNb)
 * [10/1/2018 PDF](https://drive.google.com/open?id=1sJHJoUStZIJy3I_oi767AnDcWUB6jgAI)
 * [9/24/2018 PDF](https://drive.google.com/open?id=18xgaE-6XKza2Vsaf9qbFTqVdxsUqSUVw)
