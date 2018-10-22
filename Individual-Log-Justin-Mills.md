@@ -1,3 +1,7 @@
+### 10/22/18
+- Completed Beta feature # 21: Integration with Third-Party Credentials
+  - Completed back-end and front-end integration for Google login
+
 ### 10/15/18
 - Completed sub-tasks of Beta feature # 21: Integration with Third-Party Credentials
   - Completed back-end and front-end integration for Github login
