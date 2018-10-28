@@ -1,6 +1,7 @@
 ### 10/29/18
 * Contributed to user manual
 * Completed sub-tasks of Production feature #24 (Polished User Interface) [Added regex matching for file downloads, improved GetRequests servlet performance, fixed bug when making the first user a 3rd-party account]
+* Created Release Feature Status list
 
 ### 10/22/18
 * Completed Production feature #28 (Interactive 3D Graphs)
