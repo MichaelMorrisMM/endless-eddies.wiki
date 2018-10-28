@@ -1,5 +1,6 @@
 ### 10/29/18
-* Finished User Manual, started feature #24, cleaning up app layout.
+* Worked on finishing User Manual
+* Started feature #24, cleaning up app layout.
 
 ### 10/22/18
 * Worked on User Manual, targeted at Professor Saad.
