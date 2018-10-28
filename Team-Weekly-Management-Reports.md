@@ -1,5 +1,5 @@
 ### Weekly Management Report links ( most recent first )
-#### [User Manual](https://drive.google.com/open?id=1N3DYtdAWu2wYIqinY-x1XG2kZs2tDfGqiakDMhM2Jyg)
+#### [User Manual](https://drive.google.com/open?id=1FStCXmWzCoMxaZ0U7yweBsB08ZiYri0A)
 
 * [10/22/2018 PDF](https://drive.google.com/open?id=1pD_VqGpXyVT_rDfiHuDfpK8j0fOXd8cH)
 * [10/15/2018 PDF](https://drive.google.com/open?id=1KB5PnyRLQjm7fy1-c_FjIjeVshSkcuNb)
