@@ -1,3 +1,7 @@
+### 11/5/18
+* I researched putting in formatting for equations on the home information screen
+* I created the WMR PDF
+
 ### 10/29/18
 * I helped work on the User Manual
 * I created link to user manual in WMR wiki page
