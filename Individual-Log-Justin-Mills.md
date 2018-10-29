@@ -1,3 +1,7 @@
+### 10/29/18
+- Completed documentation for feature # 27: Advanced HTTPS Support
+- Setup and tested TurboGen
+
 ### 10/22/18
 - Completed Beta feature # 21: Integration with Third-Party Credentials
   - Completed back-end and front-end integration for Google login
