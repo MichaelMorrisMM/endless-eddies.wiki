@@ -1,5 +1,4 @@
 ### 11/05/18
-* Worked on feature #24, cleaning up app layout.
 * Tested implementation of Professor Saad's turbulence generator.
 
 ### 10/29/18
