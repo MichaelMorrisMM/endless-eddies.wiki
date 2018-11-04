@@ -1,3 +1,22 @@
+### 11/5/18
+Completed sub-tasks of Production feature #24 (Polished User Interface):
+* Changed file/network encoding to UTF-8 to support unicode characters
+* Added multiselect parameter type
+* Refactored HTTP POST calls to improve security
+* Fixed bug where results screen was hidden if nothing was written to system out
+* Fixed styling of loading component to clash less with theme system
+* Added display field feature for select and multiselect dropdown options
+* Added url routing when logging out to appear more polished
+* Improved results grid and added column sorting
+* Improved UI responsiveness when submitting a request
+* Added automatic login when registering a new account
+* Fixed bug when computing admin used storage space
+* Improved users grid and added column sorting
+* Added feature where result files can be displayed inline as images
+* Fixed potential bug with loading component
+* Added regular session checks and session extension mechanism on backend
+* Improved UI responsiveness when session has expired
+
 ### 10/29/18
 * Contributed to user manual
 * Completed sub-tasks of Production feature #24 (Polished User Interface) [Added regex matching for file downloads, improved GetRequests servlet performance, fixed bug when making the first user a 3rd-party account]
