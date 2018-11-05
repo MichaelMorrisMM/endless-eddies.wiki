@@ -1,3 +1,7 @@
+### 11/12/18
+* I prepared for demo and demoed the beta release
+* I created the WMR DOC and PDF
+
 ### 11/5/18
 * I researched putting in formatting for equations on the home information screen
 * I created the WMR PDF
