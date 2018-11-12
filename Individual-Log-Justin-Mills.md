@@ -1,3 +1,8 @@
+### 11/12/18
+Completed sub-tasks of Production feature #24 (Polished User Interface):
+- Added math equation parsing and rendering for home pages
+- Copied existing equations and documentation to the demo site
+
 ### 11/5/18
 - Setup post-processing script for TurboGen
 - Tested completed features of our project
