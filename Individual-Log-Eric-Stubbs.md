@@ -1,3 +1,6 @@
+### 11/12/18
+* Wrote team project description, helped prepare demo day information
+
 ### 11/05/18
 * Tested implementation of Professor Saad's turbulence generator.
 
