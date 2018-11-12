@@ -1,3 +1,12 @@
+### 11/12/18
+Completed sub-tasks of Production feature #24 (Polished User Interface):
+* Resolved Windows-specific build error
+* Improved CSS styling on multiple screens
+* Improved scrollbar behavior across entire application
+* Improved application picker component
+* Improved sort order UI on Configurator screens
+* Modified back-end parameter validation to be consistent with front-end
+
 ### 11/5/18
 Completed sub-tasks of Production feature #24 (Polished User Interface):
 * Changed file/network encoding to UTF-8 to support unicode characters
