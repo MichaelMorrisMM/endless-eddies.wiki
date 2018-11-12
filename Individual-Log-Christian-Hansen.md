@@ -1,5 +1,5 @@
 ### 11/12/18
-* I prepared for demo and demoed the beta release
+* I prepared for demo and demoed the beta release ( Well will demo on 11/12/2018, because we were not able to meet to do the demo ).
 * I created the WMR DOC and PDF
 
 ### 11/5/18
