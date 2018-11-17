@@ -28,5 +28,4 @@ Production | Setup/Installation Documentation | pending
 Production | User-Defined Styles | done
 Production | Advanced HTTPS Support | done
 Production | Interactive 3D Graphs | done
-Production | Command Line Configurator | pending
 Production | User Help | done
