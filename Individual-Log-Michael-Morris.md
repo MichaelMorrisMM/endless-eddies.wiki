@@ -1,3 +1,9 @@
+### 11/19/18
+Completed sub-task of Production feature #24 (Polished User Interface):
+* Added tooltips throughout application to improve user experience
+Completed sub-task of Production feature #25 (Setup/Installation Documentation):
+* Updated repository README
+
 ### 11/12/18
 Completed sub-tasks of Production feature #24 (Polished User Interface):
 * Resolved Windows-specific build error
