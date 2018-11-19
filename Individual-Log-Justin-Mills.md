@@ -1,3 +1,7 @@
+### 11/19/18
+- Sent project demo to our sponsor
+- Added new release version of the project on Github
+
 ### 11/12/18
 Completed sub-tasks of Production feature #24 (Polished User Interface):
 - Added math equation parsing and rendering for home pages
