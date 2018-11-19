@@ -1,3 +1,6 @@
+###
+* Worked on feature #24, Polished User Interface
+
 ### 11/12/18
 * Wrote team project description, helped prepare demo day information
 
