@@ -23,8 +23,8 @@ Beta | Built-in Styles / Real-Time Style Updates | done
 Beta | Integration with Third-Party Credentials | done
 Beta | Arbitrary URL Navigation | done
 Beta | Downloadable Graphs | done
-Production | Polished User Interface | pending
-Production | Setup/Installation Documentation | pending
+Production | Polished User Interface | done
+Production | Setup/Installation Documentation | done
 Production | User-Defined Styles | done
 Production | Advanced HTTPS Support | done
 Production | Interactive 3D Graphs | done
