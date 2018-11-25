@@ -1,3 +1,7 @@
+### 11/26/18
+* I created the WMR DOC and PDF
+* I added a new theme
+
 ### 11/19/18
 * I helped polish the application
 * I created the WMR DOC and PDF
