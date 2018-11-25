@@ -1,5 +1,6 @@
 ### 11/26/18
 * Completed sub-task of Production feature #24 (Polished User Interface) [Set secure flag on session cookie, performed final pass through server code]
+* Performed final regression tests for entire application in preparation for deployment
 
 ### 11/19/18
 * Completed sub-task of Production feature #24 (Polished User Interface) [Added tooltips throughout application to improve user experience]
