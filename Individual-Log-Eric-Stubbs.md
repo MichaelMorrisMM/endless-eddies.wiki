@@ -1,3 +1,7 @@
+### 11/26/18
+* Worked on feature #24, Polished User Interface
+* Tested features for final release
+
 ### 11/19/18
 * Worked on feature #24, Polished User Interface
 
