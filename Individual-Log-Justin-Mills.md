@@ -1,3 +1,6 @@
+### 11/26/18
+- Coordinated with our project sponsor
+
 ### 11/19/18
 - Sent project demo to our sponsor
 - Added new release version of the project on Github
