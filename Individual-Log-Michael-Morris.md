@@ -1,3 +1,6 @@
+### 12/3/18
+* General preparation for demo day
+
 ### 11/26/18
 * Completed sub-task of Production feature #24 (Polished User Interface) [Set secure flag on session cookie, performed final pass through server code]
 * Performed final regression tests for entire application in preparation for deployment
