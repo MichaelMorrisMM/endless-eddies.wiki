@@ -1,3 +1,6 @@
+### 12/3/18
+- Preparation for demo day
+
 ### 11/26/18
 - Coordinated with our project sponsor
 
