@@ -1,3 +1,6 @@
+### 12/3/18
+* I prepared for demo day
+
 ### 11/26/18
 * I created the WMR DOC and PDF
 * I added a new theme
